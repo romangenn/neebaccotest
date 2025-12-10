@@ -1,6 +1,6 @@
 from sqlalchemy import Column, String, Boolean, Integer, ForeignKey
 from sqlalchemy.orm import relationship
-from base import BaseModel
+from app.models.base import BaseModel
 
 class Item(BaseModel):
     __tablename__ = "items"

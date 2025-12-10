@@ -8,4 +8,4 @@ class HS_code(BaseModel):
     code = Column(String, nullable=False)
     name_ru = Column(String, nullable=False)
     name_en = Column(String, nullable=False)
-    item = relationship("item", back_populates="hs_code")
+    item = relationship("Item", back_populates="hs_code")

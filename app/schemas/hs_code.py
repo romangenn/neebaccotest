@@ -10,12 +10,12 @@ class HS_code_create(BaseModel):
     name_ru: cirillic_symbols_validation
     name_en: latin_symbols_validation
 
-class HS_code_update:
+class HS_code_update(BaseModel):
     code: Optional[ten_digits_validation]
     name_ru: Optional[cirillic_symbols_validation]
     name_en: Optional[latin_symbols_validation]
 
-class HS_code_response:
+class HS_code_response(BaseModel):
     id:int
     code:str
     name_ru:str

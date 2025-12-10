@@ -1,6 +1,6 @@
 from pydantic import Field, BaseModel, ConfigDict
 from typing import Optional, Annotated
-from hs_code import HS_code_response
+from app.schemas.hs_code import HS_code_response
 
 cirillic_symbols_validation = Annotated[str, Field(pattern=r'^[А-Яа-яЁё\s]+$')]
 latin_symbols_validation = Annotated[str, Field(pattern=r'^[A-Za-z\s]+$')]
